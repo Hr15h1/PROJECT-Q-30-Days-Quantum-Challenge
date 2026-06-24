@@ -18,4 +18,5 @@ Each notebook contains the concepts, experiments, and implementations covered on
 ### Progress
 
 * ✅ Day 1 Completed
-* ⏳ Days 2–30 In Progress
+* ✅ Day 2 Completed
+* ⏳ Days 3–30 In Progress
