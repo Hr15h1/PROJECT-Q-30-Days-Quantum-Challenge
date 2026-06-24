@@ -1,0 +1,10 @@
+qiskit==1.4.3
+qiskit[visualization]
+qiskit-aer-gpu
+qiskit-ibm-runtime==0.44.0
+numpy
+pandas
+matplotlib
+pylatexenc
+jupyter
+ipykernel
